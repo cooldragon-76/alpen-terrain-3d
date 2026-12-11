@@ -1,0 +1,140 @@
+/* ALPEN – Swiss Cartographic Design Tokens (4px Grid, Zero Neon) */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Core Surfaces – Dark Slate Studio */
+  --bg-canvas: #121416;
+  --bg-panel: rgba(20, 22, 26, 0.90);
+  --bg-panel-solid: #14161A;
+  --bg-elevated: #1D2025;
+  --bg-subtle: rgba(242, 241, 236, 0.05);
+  --bg-hover: rgba(242, 241, 236, 0.08);
+  --bg-active: rgba(242, 241, 236, 0.13);
+
+  /* Hairlines */
+  --border: rgba(244, 244, 240, 0.11);
+  --border-strong: rgba(244, 244, 240, 0.21);
+  --border-subtle: rgba(244, 244, 240, 0.06);
+
+  /* Typography Ink */
+  --text-primary: #F2F1EC;
+  --text-secondary: #A8ABB2;
+  --text-muted: #787C85;
+
+  /* Single Swiss Signal Accent */
+  --accent: #E85038;
+  --accent-hover: #F0624B;
+  --accent-ink: #121416;
+  --accent-soft: rgba(232, 80, 56, 0.16);
+  --accent-border: rgba(232, 80, 56, 0.42);
+
+  /* Peak Label Pill */
+  --peak-bg: rgba(18, 20, 22, 0.78);
+  --peak-border: rgba(244, 244, 240, 0.18);
+  --peak-tick: rgba(242, 241, 236, 0.52);
+
+  /* Range Track */
+  --track-bg: rgba(244, 244, 240, 0.14);
+  --thumb-bg: #F2F1EC;
+  --thumb-border: #121416;
+
+  /* Neutral Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.34);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.46);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Core Surfaces – Light Map Atelier */
+  --bg-canvas: #ECEAE3;
+  --bg-panel: rgba(248, 246, 241, 0.94);
+  --bg-panel-solid: #F8F6F1;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: rgba(24, 24, 27, 0.04);
+  --bg-hover: rgba(24, 24, 27, 0.07);
+  --bg-active: rgba(24, 24, 27, 0.11);
+
+  /* Hairlines */
+  --border: rgba(24, 24, 27, 0.11);
+  --border-strong: rgba(24, 24, 27, 0.22);
+  --border-subtle: rgba(24, 24, 27, 0.06);
+
+  /* Typography Ink */
+  --text-primary: #18181A;
+  --text-secondary: #525258;
+  --text-muted: #74767E;
+
+  /* Single Swiss Signal Accent */
+  --accent: #D9381E;
+  --accent-hover: #BF2F18;
+  --accent-ink: #FFFFFF;
+  --accent-soft: rgba(217, 56, 30, 0.11);
+  --accent-border: rgba(217, 56, 30, 0.36);
+
+  /* Peak Label Pill */
+  --peak-bg: rgba(248, 246, 241, 0.86);
+  --peak-border: rgba(24, 24, 27, 0.16);
+  --peak-tick: rgba(24, 24, 27, 0.45);
+
+  /* Range Track */
+  --track-bg: rgba(24, 24, 27, 0.14);
+  --thumb-bg: #18181A;
+  --thumb-border: #F8F6F1;
+
+  /* Neutral Shadows */
+  --shadow-sm: 0 2px 8px rgba(24, 24, 27, 0.07);
+  --shadow-md: 0 8px 24px rgba(24, 24, 27, 0.10);
+  --shadow-lg: 0 16px 40px rgba(24, 24, 27, 0.14);
+}
+
+:root {
+  /* Official SLF / Swiss Avalanche Slope Bands */
+  --slope-safe: #8A8F98;
+  --slope-30: #D9B44A;
+  --slope-35: #DF7A2E;
+  --slope-40: #D9381E;
+  --slope-45: #8C1D24;
+
+  /* Strict 4px Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-11: 44px;
+
+  /* Geometry */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Layout Dimensions */
+  --topbar-height: 44px;
+  --inspector-width: 288px;
+  --hud-inset: 12px;
+
+  /* Typography */
+  --font-sans: "Inter", "Helvetica Neue", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Cascadia Mono", "Consolas", ui-monospace, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+  }
+}
